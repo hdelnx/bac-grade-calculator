@@ -1,1 +1,8 @@
-# bac-grade-calculator
+# Bac Grade Calculator
+
+أداة بسيطة بلغة Python لحساب معدل الباكالوريا انطلاقاً من نقط المراقبة المستمرة، الامتحان الجهوي، والامتحان الوطني.
+
+## طريقة الاستعمال
+
+```bash
+python calculator.py
